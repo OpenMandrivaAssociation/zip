@@ -8,10 +8,10 @@
 Name:		zip
 Summary:	A file compression and packaging utility compatible with PKZIP
 Version:	3.0
-Release:	24
+Release:	25
 License:	BSD-like
 Group:		Archiving/Compression
-Url:		https://www.info-zip.org/pub/infozip/
+Url:		https://libzip.org
 Source0:	http://dfn.dl.sourceforge.net/sourceforge/infozip/%{name}%{filever}.zip
 Source100:	%{name}.rpmlintrc
 Patch0:		zip-2.3-unforce-cflags.patch
